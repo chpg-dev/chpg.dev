@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="chpg.dev is an ecosystem for compound hierarchal property graphs, large-scale code analysis, and human-AI-machine intelligence amplification."
+    >
+    <title>chpg.dev | Compound Hierarchal Property Graphs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="chpg.dev home">
+        <span class="brand-mark" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+        <span>chpg.dev</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#engine">Engine</a>
+        <a href="#bridge">Bridge</a>
+        <a href="#pgv">PGV</a>
+        <a href="#algebra">Algebra</a>
+        <a href="#roadmap">Roadmap</a>
+      </nav>
+      <a class="nav-action" href="#projects">Explore</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <img
+          class="hero-image"
+          src="images/machine_sympathy.png"
+          alt="A high-speed aircraft breaking through clouds with graph data overlays"
+        >
+        <div class="hero-shade"></div>
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Compound Hierarchal Property Graphs</p>
+          <h1>chpg.dev</h1>
+          <p class="hero-copy">
+            A home for graph-native systems that make connected software,
+            machines, and AI collaborators understandable at scale.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button primary" href="#projects">
+              View projects
+              <span aria-hidden="true">-&gt;</span>
+            </a>
+            <a class="button secondary" href="#principles">Read principles</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="Runtime snapshot">
+          <div class="panel-topline">
+            <span>UniverseGraph</span>
+            <span>zero allocation viewport</span>
+          </div>
+          <div class="metric-row">
+            <span>nodes</span>
+            <strong data-count-to="2400000">0</strong>
+          </div>
+          <div class="metric-row">
+            <span>edges</span>
+            <strong data-count-to="18400000">0</strong>
+          </div>
+          <div class="bitbar" aria-hidden="true">
+            <span style="--w: 82%"></span>
+            <span style="--w: 58%"></span>
+            <span style="--w: 94%"></span>
+          </div>
+          <p>
+            Declarative subgraphs as bitwise masks over a cache-local universe.
+          </p>
+        </aside>
+      </section>
+
+      <section class="thesis">
+        <div class="thesis-inner">
+          <p class="quote">
+            "Intelligence amplifying systems can beat AI systems at any given
+            level of available systems technology."
+          </p>
+          <p class="quote-source">Fred Brooks</p>
+        </div>
+      </section>
+
+      <section class="section shell" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Two projects, one graph substrate</p>
+          <h2>Not just an in-memory graph database. A toolchain for Man, AI, and Machine.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card" id="engine">
+            <div class="project-kicker">Project 01</div>
+            <h3>High-performance property graph ecosystem</h3>
+            <p>
+              A graph engine for large-scale software analysis, AI tooling, and
+              interactive exploration. It combines set-theoretic graph algebra,
+              cache-efficient execution, and human-centered visualization.
+            </p>
+            <ul class="feature-list">
+              <li>EphemeralGraph absorbs rapid topological mutation.</li>
+              <li>Universe flushes into a read-optimized columnar engine.</li>
+              <li>UniverseGraph viewports hold zero domain objects.</li>
+            </ul>
+          </article>
+
+          <article class="project-card bridge-card" id="bridge">
+            <div class="project-kicker">Project 02</div>
+            <h3>Intelligence amplification bridge</h3>
+            <p>
+              A graph lingua franca for interfaces where people, AI agents, and
+              machines reason together. PGV is the embeddable viewer surface:
+              immutable graph snapshots, graph diffs, pan/zoom, search, minimaps,
+              and DOM/SVG rendering for compound program-analysis graphs.
+            </p>
+            <div class="project-links">
+              <a href="https://ben-holland.com/pgv" target="_blank" rel="noreferrer">Live PGV demo</a>
+              <a href="https://github.com/benjholla/pgv" target="_blank" rel="noreferrer">@pgv/graph-core</a>
+            </div>
+            <div class="embed-preview" id="pgv">
+              <div class="viewer-preview" aria-label="Mock property graph viewer">
+                <div class="viewer-toolbar">
+                  <div class="viewer-search">
+                    <span>search</span>
+                    <strong>attr:sourceLine 42</strong>
+                  </div>
+                  <div class="viewer-tools" aria-hidden="true">
+                    <span>+</span>
+                    <span>-</span>
+                    <span>fit</span>
+                    <span>dark</span>
+                  </div>
+                </div>
+                <div class="viewer-stage">
+                  <svg class="viewer-edges" viewBox="0 0 760 430" aria-hidden="true">
+                    <defs>
+                      <marker id="arrow" markerHeight="8" markerWidth="8" orient="auto" refX="7" refY="4">
+                        <path d="M0,0 L8,4 L0,8 Z"></path>
+                      </marker>
+                    </defs>
+                    <path class="edge selected" d="M204 118 H310 V150 H416"></path>
+                    <path class="edge" d="M204 118 H310 V248 H424"></path>
+                    <path class="edge focus" d="M512 188 H612 V246"></path>
+                    <path class="edge" d="M512 286 H612 V246"></path>
+                    <path class="edge faint" d="M214 304 H304 V248 H424"></path>
+                    <path class="edge faint" d="M612 246 H676 V334"></path>
+                  </svg>
+
+                  <div class="compound-frame">
+                    <div class="compound-title">function main()</div>
+                  </div>
+
+                  <article class="graph-node node-entry">
+                    <h4>Entry</h4>
+                    <dl>
+                      <dt>kind</dt>
+                      <dd>ControlFlow_Node</dd>
+                      <dt>id</dt>
+                      <dd>n:main.entry</dd>
+                    </dl>
+                  </article>
+
+                  <article class="graph-node node-branch selected">
+                    <h4>Branch</h4>
+                    <dl>
+                      <dt>expr</dt>
+                      <dd>user.isTrusted</dd>
+                      <dt>rank</dt>
+                      <dd>2</dd>
+                    </dl>
+                  </article>
+
+                  <article class="graph-node node-call">
+                    <h4>Call</h4>
+                    <dl>
+                      <dt>target</dt>
+                      <dd>validateSession</dd>
+                      <dt>edge</dt>
+                      <dd>CALLS</dd>
+                    </dl>
+                  </article>
+
+                  <article class="graph-node node-return">
+                    <h4>Return</h4>
+                    <dl>
+                      <dt>state</dt>
+                      <dd>sanitized</dd>
+                      <dt>line</dt>
+                      <dd>42</dd>
+                    </dl>
+                  </article>
+
+                  <aside class="viewer-minimap" aria-label="Graph minimap">
+                    <span class="mini-node n1"></span>
+                    <span class="mini-node n2"></span>
+                    <span class="mini-node n3"></span>
+                    <span class="mini-node n4"></span>
+                    <span class="mini-window"></span>
+                  </aside>
+                </div>
+                <div class="viewer-status">
+                  <span>GraphSnapshot</span>
+                  <span>GraphDiff +5 / -2</span>
+                  <span>DOM/SVG renderer</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section principles" id="principles">
+        <div class="section-heading compact">
+          <p class="eyebrow">Mechanical sympathy, graph semantics</p>
+          <h2>Designed around what the machine can do quickly and what the mind can understand.</h2>
+        </div>
+        <div class="principle-grid" id="algebra">
+          <article>
+            <span>01</span>
+            <h3>Set-theoretic graph algebra</h3>
+            <p>
+              Graphs behave like mathematical sets. Union, intersection, and
+              difference create expressive subgraphs without mutating the source.
+            </p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Dual-engine architecture</h3>
+            <p>
+              A two-tier, LSM-style model lets object-oriented mutation land
+              quickly before compacting into a query-optimized universe.
+            </p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Zero-allocation viewports</h3>
+            <p>
+              Views are bitwise masks over centralized storage, keeping graph
+              slicing cheap even when the topology is enormous.
+            </p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>Cache-local execution</h3>
+            <p>
+              Primitive arrays and dense adjacency structures replace pointer
+              chasing so traversals can run as tight CPU-friendly math.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section architecture">
+        <div class="architecture-copy">
+          <p class="eyebrow">From code property graph to shared cognition</p>
+          <h2>One substrate, many lenses.</h2>
+          <p>
+            CHPG is built for the scale and density of advanced static program
+            analysis: millions of nodes, compilation structures, dependency
+            surfaces, inferred relationships, and live exploratory views.
+          </p>
+        </div>
+        <div class="architecture-stack" aria-label="CHPG architecture layers">
+          <div class="layer">
+            <span>messy world</span>
+            <strong>EphemeralGraph</strong>
+            <small>mutable ingestion and topology edits</small>
+          </div>
+          <div class="layer">
+            <span>compact core</span>
+            <strong>Universe</strong>
+            <small>columnar storage, primitive adjacency, bitsets</small>
+          </div>
+          <div class="layer">
+            <span>active lens</span>
+            <strong>UniverseGraph</strong>
+            <small>zero-allocation algebraic viewport</small>
+          </div>
+          <div class="layer">
+            <span>interaction</span>
+            <strong>Visualization + Agents</strong>
+            <small>MCP, VS Code, notebooks, web, database frontends</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="section roadmap" id="roadmap">
+        <div class="roadmap-panel">
+          <div>
+            <p class="eyebrow">Landing page now, living lab next</p>
+            <h2>The website becomes the product surface.</h2>
+          </div>
+          <div class="roadmap-items">
+            <p><strong>Today</strong> brand, positioning, and project map.</p>
+            <p><strong>Next</strong> embedded graph examples and documentation paths.</p>
+            <p><strong>Later</strong> live database frontends and agent-mediated exploration.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>chpg.dev</span>
+      <span>Compound Hierarchal Property Graphs for minds, machines, and the systems between them.</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
