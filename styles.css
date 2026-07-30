@@ -167,7 +167,7 @@ a {
   align-items: end;
   color: var(--white);
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(280px, 410px);
+  grid-template-columns: 1fr;
   gap: clamp(22px, 4vw, 64px);
   min-height: min(860px, 88svh);
   overflow: hidden;
@@ -263,80 +263,6 @@ a {
 .button.secondary {
   background: rgba(255, 255, 255, 0.08);
   color: var(--white);
-}
-
-.hero-panel {
-  align-self: end;
-  background: var(--glass);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  border-radius: 8px;
-  box-shadow: var(--shadow);
-  color: rgba(255, 255, 255, 0.76);
-  max-width: 410px;
-  padding: 20px;
-  position: relative;
-  z-index: 2;
-}
-
-.panel-topline,
-.metric-row {
-  display: flex;
-  justify-content: space-between;
-}
-
-.panel-topline {
-  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
-  color: var(--lime);
-  font-family: "JetBrains Mono", Consolas, monospace;
-  font-size: 0.72rem;
-  gap: 18px;
-  padding-bottom: 12px;
-  text-transform: uppercase;
-}
-
-.panel-topline span:last-child {
-  color: rgba(255, 255, 255, 0.55);
-  text-align: right;
-}
-
-.metric-row {
-  align-items: baseline;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  gap: 18px;
-  padding: 16px 0;
-}
-
-.metric-row span {
-  color: rgba(255, 255, 255, 0.58);
-  font-size: 0.82rem;
-  font-weight: 700;
-  text-transform: uppercase;
-}
-
-.metric-row strong {
-  color: var(--white);
-  font-family: "JetBrains Mono", Consolas, monospace;
-  font-size: clamp(1.25rem, 4vw, 2rem);
-}
-
-.bitbar {
-  display: grid;
-  gap: 8px;
-  margin: 18px 0;
-}
-
-.bitbar span {
-  background: linear-gradient(90deg, var(--cyan), var(--lime));
-  border-radius: 999px;
-  display: block;
-  height: 6px;
-  opacity: 0.9;
-  width: var(--w);
-}
-
-.hero-panel p {
-  line-height: 1.55;
-  margin: 0;
 }
 
 .thesis {
@@ -1009,7 +935,6 @@ a {
     display: none;
   }
 
-  .hero,
   .section-heading,
   .project-grid,
   .architecture,
@@ -1021,10 +946,6 @@ a {
     align-items: start;
     min-height: auto;
     padding-top: 112px;
-  }
-
-  .hero-panel {
-    max-width: none;
   }
 
   .principle-grid {
@@ -1072,15 +993,6 @@ a {
 
   .hero h1 {
     font-size: clamp(3.35rem, 17vw, 4.7rem);
-  }
-
-  .panel-topline {
-    flex-direction: column;
-    gap: 4px;
-  }
-
-  .panel-topline span:last-child {
-    text-align: left;
   }
 
   .thesis-inner,
