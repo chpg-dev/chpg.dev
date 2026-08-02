@@ -485,7 +485,6 @@ a {
   border-radius: 8px;
   flex: 1;
   margin-top: 26px;
-  min-height: 360px;
   overflow: hidden;
   position: relative;
 }
@@ -667,10 +666,6 @@ a {
 
   .project-card {
     min-height: auto;
-  }
-
-  .embed-preview {
-    min-height: 430px;
   }
 }
 
